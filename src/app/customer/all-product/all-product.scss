@@ -1,0 +1,59 @@
+/* Filter bar */
+.filter-bar {
+  border: 1px solid #e9ecef;
+}
+
+.filter-bar .input-group-text {
+  background: transparent;
+  border-right: 0;
+}
+
+.filter-bar .form-control {
+  border-left: 0;
+  background: transparent;
+}
+
+.filter-bar .form-control:focus {
+  box-shadow: none;
+  background: transparent;
+}
+
+/* Product cards */
+.product-card .product-media {
+  aspect-ratio: 16 / 9;
+}
+
+.product-card .product-media img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card .badge.top-2 {
+  top: 0.75rem;
+}
+
+.product-card .badge.start-2 {
+  left: 0.75rem;
+}
+
+.product-card .badge.end-2 {
+  right: 0.75rem;
+}
+
+/* View toggle buttons */
+.btn-group .btn.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .filter-bar .d-flex {
+    justify-content: start !important;
+  }
+  
+  .filter-bar .justify-content-md-end {
+    justify-content: start !important;
+  }
+}

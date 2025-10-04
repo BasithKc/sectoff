@@ -1,0 +1,39 @@
+.pv-gallery .ratio { min-height: 420px; }
+
+.thumb-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: .75rem;
+  background: #f3f5f8;
+  border: 1px solid #e6e9ee;
+}
+
+.thumb-btn.active { outline: 2px solid #0d6efd; }
+
+.pv-qty .form-control { width: 56px; }
+.pv-qty .btn { width: 40px; }
+
+/* Tabs */
+:host ::ng-deep .p-tabview-nav {
+  background: #f6f8fa;
+  border-radius: .75rem;
+  padding: .25rem;
+}
+
+:host ::ng-deep .p-tabview-nav li .p-tabview-nav-link {
+  border: 0;
+  border-radius: .5rem;
+}
+
+:host ::ng-deep .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  background: #ffffff;
+  box-shadow: 0 0 0 1px #e9eef3 inset;
+}
+
+.bullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  display: inline-block;
+}
+

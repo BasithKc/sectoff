@@ -1,0 +1,99 @@
+<nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+  <div class="container-fluid align-items-center">
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <span class="brand-mark rounded-3 d-inline-block"></span>
+      <span class="fw-semibold">ShopFlow</span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#headerNavbar"
+      aria-controls="headerNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="headerNavbar">
+      <!-- Left nav -->
+      <ul class="navbar-nav me-lg-4 mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item dropdown position-static">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Products
+          </a>
+          <div class="dropdown-menu dropdown-mega-small p-3 shadow border-0">
+            <div class="row g-3 align-items-stretch">
+              <div class="col-5">
+                <div class="featured-tile h-100 rounded-4 p-3">
+                  <div class="text-secondary small">Featured</div>
+                  <h6 class="fw-semibold mb-2">Featured Products</h6>
+                  <p class="mb-0 text-secondary small">Discover our hand-picked selection of premium items.</p>
+                </div>
+              </div>
+              <div class="col-7">
+                <div class="d-flex flex-column gap-3 py-1">
+                  <a href="#" class="text-decoration-none">
+                    <div class="fw-semibold">Electronics</div>
+                    <div class="text-secondary small">Cutting-edge tech and gadgets</div>
+                  </a>
+                  <a href="#" class="text-decoration-none">
+                    <div class="fw-semibold">Fashion</div>
+                    <div class="text-secondary small">Trendy clothing and accessories</div>
+                  </a>
+                  <a href="#" class="text-decoration-none">
+                    <div class="fw-semibold">Home & Living</div>
+                    <div class="text-secondary small">Beautiful items for your space</div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item" [routerLink]="['/about']">
+          <a class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Search (center on lg+) -->
+      <form class="d-flex flex-grow-1 order-lg-2 me-lg-4 my-2 my-lg-0" role="search">
+        <div class="input-group header-search">
+          <span class="input-group-text bg-transparent border-end-0 pe-0">
+            <i class="fa-solid fa-magnifying-glass text-muted"></i>
+          </span>
+          <input class="form-control border-start-0" type="search" placeholder="Search products..."
+            aria-label="Search products" />
+        </div>
+      </form>
+
+      <!-- Right icons -->
+      <ul class="navbar-nav ms-auto gap-3 align-items-center order-lg-3">
+        <li class="nav-item">
+          <a class="nav-link position-relative" href="#" aria-label="Wishlist">
+            <i class="fa-regular fa-heart fs-5"></i>
+          </a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link position-relative" href="#" aria-label="Cart">
+            <i class="fa-solid fa-cart-shopping fs-5"></i>
+            <span
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary cart-badge">3</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" aria-label="Account">
+            <i class="fa-regular fa-user fs-5"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <button class="btn btn-link nav-link p-0" type="button" aria-label="Toggle theme">
+            <i class="fa-regular fa-sun fs-5"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

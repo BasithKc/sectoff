@@ -1,0 +1,16 @@
+.footer .brand-mark {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #4f8cff, #6aa8ff);
+  box-shadow: 0 4px 12px rgba(79, 140, 255, 0.25);
+}
+
+.footer-links li + li { margin-top: .5rem; }
+.footer-links a { color: #6c757d; text-decoration: none; }
+.footer-links a:hover { color: #0d6efd; }
+
+.footer-icon-link:hover { color: #0d6efd !important; }
+
+.footer-legal { color: #6c757d; text-decoration: none; }
+.footer-legal:hover { color: #0d6efd; }
+

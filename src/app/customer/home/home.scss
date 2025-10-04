@@ -1,0 +1,98 @@
+.hero-card {
+  height: 440px;
+}
+
+.hero-img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.floating-card {
+  position: absolute;
+  z-index: 2;
+  background: #fff;
+}
+
+.floating-top {
+  top: 16px;
+  left: 16px;
+}
+
+.floating-right {
+  right: 16px;
+  bottom: 16px;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.perk-dot {
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  border-radius: 999px;
+}
+
+/* Product grid */
+.product-card .product-media {
+  aspect-ratio: 16 / 9;
+}
+
+.product-card .product-media img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card .badge.top-2 {
+  top: 0.75rem;
+}
+
+.product-card .badge.start-2 {
+  left: 0.75rem;
+}
+
+.product-card .badge.end-2 {
+  right: 0.75rem;
+}
+
+.product-card .actions {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.product-card:hover .actions {
+  opacity: 1;
+}
+
+/* Category cards */
+.category-card {
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.08);
+  background-color: #f0f8ff !important;
+}
+
+.category-card:hover .icon-blob {
+  background-color: #e8f5e8 !important;
+}
+
+
+/* simple custom tokens for colors not in Bootstrap */
+.text-pink { color: #e83e8c; }
+.bg-pink-subtle { background: rgba(232,62,140,.12); }
+.text-violet { color: #6f42c1; }
+.bg-violet-subtle { background: rgba(111,66,193,.12); }
+

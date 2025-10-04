@@ -1,0 +1,45 @@
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #4f8cff, #6aa8ff);
+  box-shadow: 0 4px 12px rgba(79, 140, 255, 0.25);
+}
+
+.nav-item:hover {
+  background-color: #f8f9fa;
+  cursor: pointer;
+}
+
+.header-search .form-control {
+  background-color: #f8f9fa;
+}
+
+.header-search .form-control:focus {
+  box-shadow: none;
+}
+
+.header-search .input-group-text {
+  border-right: 0;
+}
+
+.header-search .form-control {
+  border-left: 0;
+}
+
+.cart-badge {
+  padding: 0.25rem 0.35rem;
+  font-size: 0.65rem;
+}
+
+
+
+/* Compact dropdown card */
+/* Compact two-column mega dropdown */
+.dropdown-mega-small {
+  width: 520px;
+  border-radius: 1rem;
+}
+
+.featured-tile {
+  background: #e9f2ff;
+}

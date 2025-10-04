@@ -1,0 +1,64 @@
+.about-section {
+    background: linear-gradient(180deg, #f8fbff 60%, #e9f9ee 100%);
+    padding: 60px 0 40px 0;
+    text-align: center;
+}
+.stat-number {
+    color: #337eff;
+    font-size: 2.1rem;
+    font-weight: 700;
+}
+.btn-primary-custom {
+    background: linear-gradient(90deg, #6B52FF 0%, #6D8DFF 100%);
+    border: none;
+    color: #fff;
+}
+.btn-primary-custom:hover {
+    background: linear-gradient(90deg, #6D8DFF 0%, #6B52FF 100%);
+    color: #fff;
+}
+.stats-section {
+    padding: 40px 0 20px 0;
+}
+@media (max-width: 767.98px) {
+    .about-section {
+        padding: 40px 0 20px 0;
+    }
+    .stats-section {
+        padding: 20px 0 10px 0;
+    }
+}
+.story-section {
+    padding: 60px 15px;
+  }
+  .gradient-box {
+    background: linear-gradient(135deg, #d3e6ff 0%, #dff9ea 100%);
+    border-radius: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    height: 100%;
+    text-align: center;
+  }
+  .icon-people {
+    font-size: 3rem;
+    color: #337eff;
+    margin-bottom: 1rem;
+  }
+  .gradient-box .title {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+  }
+  .gradient-box .subtitle {
+    color: #6c757d;
+    font-size: 1rem;
+  }
+  /* Responsive height for the right side box to match left text block height on large screens */
+  @media (min-width: 992px) {
+    .gradient-box {
+      min-height: 300px;
+    }
+  }

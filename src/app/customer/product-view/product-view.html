@@ -1,0 +1,113 @@
+<section class="container py-4 py-lg-5">
+  <div class="row g-4 g-lg-5">
+    <!-- Left: Gallery -->
+    <div class="col-12 col-lg-6">
+      <div class="pv-gallery card border-0 shadow-sm rounded-4 overflow-hidden mb-3">
+        <div class="ratio ratio-1x1 bg-light-subtle d-flex align-items-center justify-content-center">
+          <i class="fa-regular fa-image fs-1 text-secondary"></i>
+        </div>
+      </div>
+      <div class="d-flex gap-3">
+        <button class="btn thumb-btn active" aria-label="Image 1"></button>
+        <button class="btn thumb-btn" aria-label="Image 2"></button>
+        <button class="btn thumb-btn" aria-label="Image 3"></button>
+      </div>
+    </div>
+
+    <!-- Right: Details -->
+    <div class="col-12 col-lg-6">
+      <div class="mb-2 small text-secondary">Electronics</div>
+      <h1 class="h2 fw-bold mb-2">Premium Wireless Headphones</h1>
+
+      <!-- rating -->
+      <div class="d-flex align-items-center gap-2 mb-3">
+        <div class="text-warning d-inline-flex">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+        <div class="small text-secondary">4.8 (124 reviews)</div>
+      </div>
+
+      <!-- price -->
+      <div class="d-flex align-items-baseline gap-3 mb-2">
+        <div class="h3 m-0 text-primary">$299.99</div>
+        <div class="text-secondary text-decoration-line-through">$399.99</div>
+      </div>
+      <div class="text-success small mb-4">Save $100.00</div>
+
+      <p class="text-secondary mb-4">
+        Experience premium sound quality with these state-of-the-art wireless headphones featuring active noise
+        cancellation and 30-hour battery life.
+      </p>
+
+      <!-- quantity & actions -->
+      <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+        <div class="d-flex align-items-center gap-2">
+          <span class="small text-secondary">Quantity:</span>
+          <div class="input-group pv-qty">
+            <button class="btn btn-light" type="button" aria-label="Decrease">–</button>
+            <input class="form-control text-center" type="text" value="1" aria-label="Quantity" />
+            <button class="btn btn-light" type="button" aria-label="Increase">+</button>
+          </div>
+        </div>
+
+        <div class="d-flex flex-grow-1 gap-3">
+          <button class="btn btn-primary flex-grow-1 d-inline-flex align-items-center justify-content-center gap-2">
+            <i class="fa-solid fa-cart-plus"></i>
+            <span>Add to Cart</span>
+          </button>
+          <button class="btn btn-outline-secondary" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+        </div>
+      </div>
+
+      <!-- perks -->
+      <div class="d-flex flex-wrap gap-4 small text-secondary">
+        <div class="d-inline-flex align-items-center gap-2"><i class="fa-regular fa-truck"></i> Free Shipping</div>
+        <div class="d-inline-flex align-items-center gap-2"><i class="fa-regular fa-shield"></i> 2 Year Warranty</div>
+        <div class="d-inline-flex align-items-center gap-2"><i class="fa-regular fa-rotate-left"></i> 30 Day Returns</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tabs: Description / Features / Reviews -->
+<section class="container pb-5">
+  <p-tabs value="desc"  >
+    <p-tablist>
+      <p-tab value="desc">Description</p-tab>
+      <p-tab value="feat">Features</p-tab>
+      <p-tab value="rev">Reviews</p-tab>
+    </p-tablist>
+
+    <p-tabpanels>
+      <p-tabpanel value="desc">
+        <p class="text-secondary">
+          Experience premium sound quality with these state-of-the-art wireless headphones featuring active noise
+          cancellation and 30-hour battery life.
+        </p>
+        <hr>
+        <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
+          et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </p-tabpanel>
+      <p-tabpanel value="feat">
+        <ul class="list-unstyled m-0">
+          <li class="d-flex align-items-center gap-2 mb-2"><span class="bullet bg-primary"></span> Active Noise Cancellation</li>
+          <li class="d-flex align-items-center gap-2 mb-2"><span class="bullet bg-primary"></span> 30-hour battery life</li>
+          <li class="d-flex align-items-center gap-2 mb-2"><span class="bullet bg-primary"></span> Premium sound quality</li>
+          <li class="d-flex align-items-center gap-2 mb-2"><span class="bullet bg-primary"></span> Wireless charging case</li>
+          <li class="d-flex align-items-center gap-2"><span class="bullet bg-primary"></span> Water resistant IPX4</li>
+        </ul>
+      </p-tabpanel>
+      <p-tabpanel value="rev">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h5 class="mb-0">Customer Reviews</h5>
+          <button pButton type="button" label="Write a Review" class="p-button-outlined"></button>
+        </div>
+        <div class="text-secondary text-center py-5">Reviews will be displayed here</div>
+      </p-tabpanel>
+    </p-tabpanels>
+  </p-tabs>
+  </section>
