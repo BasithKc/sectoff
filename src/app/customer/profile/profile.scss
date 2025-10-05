@@ -1,0 +1,186 @@
+.container-fluid {
+    background: #fafcfa;
+    min-height: 100vh;
+  }
+  .profile-card {
+    background: #fff;
+    border: 1px solid #e4ece9;
+    border-radius: 20px;
+    box-shadow: none;
+    margin-bottom: 24px;
+    .profile-avatar {
+      width: 110px;
+      height: 110px;
+      background: #f3f6f4;
+      border-radius: 100%;
+      margin-bottom: 5px;
+    }
+    .profile-name {
+      color: #296664;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .profile-email {
+      color: #619287;
+      font-size: 1.04rem;
+      margin-bottom: 0.2rem;
+    }
+    .profile-joined {
+      color: #7fa19c;
+      font-size: 0.98rem;
+      margin-bottom: 1.2rem;
+    }
+    .btn-outline-secondary {
+      border-radius: 14px;
+      padding: 8px 0;
+      font-weight: 600;
+    }
+  }
+  .custom-tabs {
+    .p-tabview-nav {
+      background: #f7f6f1;
+      border-radius: 14px;
+      margin-bottom: 17px;
+      border: none;
+    }
+    .p-tabview-nav li {
+      margin-bottom: 0;
+      border: none;
+    }
+    .p-tabview-nav-link {
+      color: #37716c;
+      font-weight: 600;
+      font-size: 1.20rem;
+      padding: 15px 46px;
+      border: none !important;
+      background: transparent !important;
+      border-radius: 14px !important;
+      transition: background 0.16s, color 0.16s;
+      &.p-tabview-selected {
+        background: #fff !important;
+        color: #295854 !important;
+        box-shadow: 0 0 0 2px #e4ece9;
+      }
+    }
+  }
+  .panel-card {
+    background: #fff;
+    border: 1px solid #e4ece9;
+    border-radius: 16px;
+    padding: 15px;
+    min-height: 370px;
+    .panel-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #295854;
+      margin-bottom: 6px;
+    }
+    .panel-desc {
+      color: #7fa19c;
+      font-size: 1.13rem;
+      margin-bottom: 13px;
+    }
+  }
+  .order-card {
+    border: 1px solid #e4ece9;
+    border-radius: 16px;
+    padding: 8px 12px;
+    background: #fff;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .order-id {
+      font-weight: 500;
+      color: #295854;
+      font-size: 1.25rem;
+    }
+    .order-date,
+    .order-items {
+      color: #7fa19c;
+      font-size: 1.08rem;
+    }
+    .badge {
+      border-radius: 18px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 6px 15px;
+    }
+    .status-delivered {
+      background: #37716c;
+      color: #fff;
+    }
+    .status-processing {
+      background: #f3f0e7;
+      color: #295854;
+      font-weight: 700;
+    }
+    .order-amount {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #37716c;
+    }
+  }
+  .wishlist-card {
+    border: 1px solid #e4ece9;
+    border-radius: 17px;
+    padding: 8px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 110px;
+    .item-img-placeholder {
+      width: 80px;
+      height: 80px;
+      background: #f3f6f4;
+      border-radius: 12px;
+    }
+    .wishlist-title {
+      color: #295854;
+      font-weight: 700;
+      font-size: 1.16rem;
+    }
+    .wishlist-price {
+      color: #619287;
+      font-size: 1.06rem;
+    }
+    .wishlist-btn {
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-weight: 600;
+      font-size: 1rem;
+      background: #37716c;
+      border: none;
+      transition: background 0.17s;
+      &:hover {
+        background: #295854;
+      }
+    }
+  }
+  .setting-card {
+    background: #fbfbf7;
+    border-radius: 11px;
+    border: 1px solid #e4ece9;
+    font-size: 1rem;
+    color: #295854;
+    padding: 7px;
+    margin-bottom: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    i {
+      color: #78968a;
+    }
+  }
+  .signout-btn {
+    background: #ed4747 !important;
+  }
+  @media (max-width: 991px) {
+    .panel-card { padding: 18px; min-height:230px;}
+    .profile-card {padding: 18px};
+  }
+  @media (max-width: 767px) {
+    .panel-card { padding: 10px 6vw; }
+    .custom-tabs .p-tabview-nav-link { font-size: 1rem; padding: 10px 16px;}
+  }
+  

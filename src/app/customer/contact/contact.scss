@@ -1,0 +1,111 @@
+.contact-section {
+    padding: 48px 15px 38px 15px;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .contact-sublead {
+    color: #638887;
+  }
+  .contact-form {
+    background: #fff;
+    border-radius: 18px;
+    padding: 34px 30px 25px 30px;
+    box-shadow: 0 10px 42px rgb(44 92 87 / 7%);
+    border: 1.5px solid #e1ece7;
+  }
+  .contact-form h3 {
+    color: #284f4b;
+    font-weight: 700;
+    font-size:1.32rem;
+    margin-bottom: 8px;
+  }
+  .contact-form small {
+    color: #719392;
+    display: block;
+    margin-bottom: 20px;
+    font-size:.98rem;
+  }
+  .form-control {
+    border-radius: 10px;
+    margin-bottom: 18px;
+    padding: 13px 15px;
+    font-size: 1.05rem;
+    background: #f8faf8;
+    border: 1.3px solid #d7eae5;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    color: #285f5a;
+  }
+  .form-control:focus {
+    border-color: #21504a;
+    box-shadow: 0 0 0 2px #cbe4db60;
+    background: #fff;
+  }
+  textarea.form-control {
+    resize: vertical;
+    min-height: 110px;
+  }
+  .btn-send {
+    background-color: #407c76;
+    border: none;
+    border-radius: 11px;
+    font-weight: 600;
+    padding: 10px 0;
+    color: #fff;
+    font-size: 1rem;
+    width: 100%;
+    box-shadow: 0 6px 18px #193c3a21;
+    margin-top: 2px;
+    letter-spacing:.03em;
+    transition: background-color 0.19s, box-shadow 0.24s;
+  }
+  .btn-send:hover {
+    background-color: #21504a;
+    box-shadow: 0 10px 30px #21504a23;
+  }
+  .contact-info {
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+  .info-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #23564c0d;
+    padding: 20px 28px;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1.5px solid #e1ece7;
+  }
+  .info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #eaf3f1;
+    min-width: 46px;
+    min-height: 46px;
+    font-size: 1.38rem;
+    color: #407c76;
+    box-shadow: 0 4px 18px #21504a13;
+  }
+  .info-text strong {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 1.13rem;
+    color: #285f5a;
+  }
+  .info-text span {
+    color: #719392;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height:1.6;
+  }
+  @media (max-width: 991px) {
+    .contact-section { padding: 22px 0; }
+    .contact-form { padding: 20px 12px;}
+    .info-card {padding: 14px 10px;}
+  }

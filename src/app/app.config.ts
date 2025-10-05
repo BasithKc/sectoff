@@ -14,7 +14,7 @@ export const appConfig: ApplicationConfig = {
       theme: {
         preset: Aura,
         options: {
-          darkModeSelector: 'html[data-theme="dark"]'
+          darkModeSelector: '.my-app-dark'
         }
       }
     }),

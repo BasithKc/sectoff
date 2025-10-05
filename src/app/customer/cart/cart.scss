@@ -1,0 +1,121 @@
+.cart-item-card {   
+  border-radius: 16px;
+  border: 1px solid #e4ece9;
+  background: #fff;
+  padding: 24px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+}
+.cart-item-img {
+  width: 90px;
+  height: 90px;
+  background: #f3f6f4;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+.cart-item-details h6 {
+  color: #295854;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.cart-item-details .price {
+  color: #4b7972;
+  font-size: 1rem;
+}
+.cart-actions, .cart-total {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.qty-btn {
+  border-radius: 8px;
+  border: 1px solid #cddad9;
+  width: 36px;
+  height: 36px;
+  background: #fff;
+  color: #295854;
+  font-size: 1.2rem;
+}
+.qty-btn:focus { box-shadow: none; }
+.remove-link {
+  color: #d24b4b;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 7px;
+}
+
+.remove-link:hover {
+    background-color: var(--btn-color);
+}
+.order-summary-card {
+  border-radius: 16px;
+  border: 1px solid #e4ece9;
+  background: #fff;
+  padding: 32px 24px;
+  margin-bottom: 20px;
+}
+.order-title, .coupon-title {
+  color: #295854;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.total-row {
+  border-top: 1px solid #e4ece9;
+  margin-top: 18px;
+  padding-top: 14px;
+  font-weight: 700;
+  font-size: 1.18rem;
+  color: #295854;
+}
+.btn-checkout {
+  background: #3d6d68;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: none;
+  transition: background 0.17s;
+}
+.btn-checkout:hover { background: #295854; }
+.btn-continue {
+  border-radius: 8px;
+  border: 1px solid #e4ece9;
+  background: #fff;
+  color: #295854;
+  font-weight: 500;
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-continue:hover {
+    background-color: var(--btn-color);
+    color: #fff;
+}
+.coupon-input-group input,
+.coupon-input-group button {
+  border: none !important;
+  box-shadow: none !important;
+}
+.coupon-input-group input {
+  background: transparent;
+}
+.coupon-input-group button {
+  color: #295854;
+}
+@media (max-width: 991px) {
+  .order-summary-card {padding:18px;}
+  .cart-item-card {flex-direction:column;align-items:flex-start;}
+  .cart-item-img {margin-bottom:12px;}
+  .cart-actions {margin-top:10px;}
+}

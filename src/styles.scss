@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+    --hero-primary: #225d59;
+    --hero-accent: #aaa169;
+    --hero-btn: linear-gradient(90deg, #3c9fae 0%, #54b49a 100%);
+    --btn-color: #e1a143
+}
+
+h1,
+h2 {
+    color: var(--hero-primary);
+}
+
+a {
+    text-decoration: none;
+}
+.page-title {
+    font-weight: 700;
+    color: #295854;
+    margin-bottom: 10px;
+  }

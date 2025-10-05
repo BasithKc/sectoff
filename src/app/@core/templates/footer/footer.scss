@@ -1,16 +1,71 @@
 .footer .brand-mark {
   width: 28px;
   height: 28px;
-  background: linear-gradient(135deg, #4f8cff, #6aa8ff);
-  box-shadow: 0 4px 12px rgba(79, 140, 255, 0.25);
+  background: linear-gradient(135deg, #59a4a1, #a77a50);
+  box-shadow: 0 4px 12px rgba(89, 164, 161, 0.25);
+  display: inline-block;
 }
-
-.footer-links li + li { margin-top: .5rem; }
-.footer-links a { color: #6c757d; text-decoration: none; }
-.footer-links a:hover { color: #0d6efd; }
-
-.footer-icon-link:hover { color: #0d6efd !important; }
-
-.footer-legal { color: #6c757d; text-decoration: none; }
-.footer-legal:hover { color: #0d6efd; }
-
+.footer-links li + li {
+  margin-top: 0.5rem;
+}
+.footer-links a {
+  color: #59857b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer-links a:hover {
+  color: #225d59;
+  text-decoration: underline;
+}
+.footer-icon-link {
+  transition: color 0.2s ease;
+}
+.footer-icon-link:hover {
+  color: #225d59 !important;
+}
+.footer-legal {
+  color: #59857b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer-legal:hover {
+  color: #225d59;
+  text-decoration: underline;
+}
+.btn-sectoff {
+  background-color: #cb8a46;
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 0.38rem 1.4rem;
+  font-size: 1rem;
+  box-shadow: 0 3px 8px rgb(170 146 77 / 35%);
+  transition: background-color 0.15s ease;
+}
+.btn-sectoff:hover {
+  background-color: #a0773e;
+}
+.footer-contact-info i {
+  min-width: 16px;
+  font-size: 1.1rem;
+}
+.footer-payments span.badge {
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.28em 0.8em;
+}
+@media (max-width: 768px) {
+  .footer-contact-info {
+    font-size: 0.9rem;
+  }
+  .footer-links a {
+    font-size: 0.9rem;
+  }
+  .footer-legal {
+    font-size: 0.9rem;
+  }
+  .btn-sectoff {
+    font-size: 0.95rem;
+    padding: 0.35rem 1.3rem;
+  }
+}
