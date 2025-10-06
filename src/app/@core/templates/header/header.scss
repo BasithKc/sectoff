@@ -1,29 +1,51 @@
-.brand-mark {
-  width: 28px;
-  height: 28px;
-  background: linear-gradient(135deg, #4f8cff, #6aa8ff);
-  box-shadow: 0 4px 12px rgba(79, 140, 255, 0.25);
-}
 
 .nav-item:hover {
-  background-color: #f8f9fa;
   cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.header-search {
+  max-width: 500px;
+  width: 100%;
+}
+
+.header-search .input-group {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--border-focus);
+  background-color: var(--bg-secondary);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.header-search .input-group:focus-within {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 0.2rem rgba(60, 159, 174, 0.25);
+}
+
+.header-search .input-group-text {
+  background-color: var(--bg-secondary);
+  padding: 0.75rem 1rem;
+  color: var(--text-muted);
 }
 
 .header-search .form-control {
-  background-color: #f8f9fa;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  padding: 0.75rem 1rem 0.75rem 0;
+  font-size: 0.95rem;
 }
 
 .header-search .form-control:focus {
   box-shadow: none;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
 }
 
-.header-search .input-group-text {
-  border-right: 0;
-}
-
-.header-search .form-control {
-  border-left: 0;
+.header-search .form-control::placeholder {
+  color: var(--text-muted);
+  font-size: 0.95rem;
 }
 
 .cart-badge {
@@ -41,5 +63,6 @@
 }
 
 .featured-tile {
-  background: #e9f2ff;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
 }

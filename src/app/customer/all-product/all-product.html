@@ -3,7 +3,8 @@
   <!-- Header -->
   <div class="text-center mb-4">
     <h1 class="display-5 fw-bold mb-2">All Products</h1>
-    <p class="text-secondary mb-0">Discover our complete collection of premium products designed to elevate your lifestyle.</p>
+    <p class="text-secondary mb-0">Discover our complete collection of premium products designed to elevate your
+      lifestyle.</p>
   </div>
 
   <!-- Search and Filter Bar -->
@@ -15,7 +16,8 @@
           <span class="input-group-text bg-transparent border-end-0">
             <i class="fa-solid fa-magnifying-glass text-muted"></i>
           </span>
-          <input class="form-control border-start-0 bg-transparent" type="search" placeholder="Search products..." aria-label="Search products">
+          <input class="form-control border-start-0 bg-transparent" type="search" placeholder="Search products..."
+            aria-label="Search products">
         </div>
       </div>
 
@@ -29,7 +31,8 @@
 
           <!-- Dropdowns -->
           <div class="dropdown">
-            <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
               All Categories
               <i class="fa-solid fa-chevron-down ms-1"></i>
             </button>
@@ -44,7 +47,8 @@
           </div>
 
           <div class="dropdown">
-            <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
               Featured
               <i class="fa-solid fa-chevron-down ms-1"></i>
             </button>
@@ -63,101 +67,57 @@
 
   <!-- Handpicked for You Section -->
   <div class="text-center mb-4">
-    <div class="badge rounded-pill bg-light text-primary-emphasis d-inline-flex align-items-center gap-2 px-3 py-2 mb-2">
+    <div
+      class="badge rounded-pill bg-light text-primary-emphasis d-inline-flex align-items-center gap-2 px-3 py-2 mb-2">
       <i class="fa-regular fa-star"></i>
       <span>Featured Collection</span>
     </div>
     <h2 class="fw-bold display-6 mb-2">Handpicked for You</h2>
-    <p class="text-secondary mb-0">Discover our carefully curated selection of premium products that combine exceptional quality with outstanding value.</p>
+    <p class="text-secondary mb-0">Discover our carefully curated selection of premium products that combine exceptional
+      quality with outstanding value.</p>
   </div>
 
   <!-- Product Grid -->
   <div class="row g-4">
-    <!-- Product Card 1 -->
+    @for (product of products; track product.id) {
     <div class="col-12 col-md-6 col-xl-3">
-      <div class="card product-card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+      <div class="card product-card h-100 border-0 rounded-4 overflow-hidden position-relative">
         <div class="product-media position-relative">
-          <img src="images/hero-shopping.jpg" class="w-100" alt="Premium Wireless Headphones" />
-          <span class="badge position-absolute top-2 start-2 bg-success text-white">Best Seller</span>
-          <span class="badge position-absolute top-2 end-2 bg-danger text-white">-25%</span>
+          <img [src]="product.image" class="w-100" [alt]="product.name" />
+          @if (product.badge) {
+          <span class="badge top-badge position-absolute {{ product.badge.type }}" [style.background-color]="product.badge.type === 'best-seller' ? '#F5A885' : 
+                                              product.badge.type === 'new' ? '#347fb3' : 
+                                              product.badge.type === 'discount' ? '#ea3d41' : 
+                                              '#d5dadf'" [style.color]="'#fff'">
+            {{ product.badge.text }}
+          </span>
+          }
+          <div class="actions d-flex justify-content-center gap-2">
+            <button class="btn btn-light btn-sm circle-btn"><i class="fa-regular fa-heart"></i></button>
+            <button class="btn btn-primary btn-sm circle-btn"><i class="fa-solid fa-cart-plus"></i></button>
+            <button [routerLink]="[product.link]" class="btn btn-light btn-sm circle-btn"><i
+                class="fa-regular fa-eye"></i></button>
+          </div>
         </div>
         <div class="card-body">
-          <div class="text-secondary small">Electronics</div>
-          <h6 class="card-title mb-2">Premium Wireless Headphones</h6>
-          <div class="d-flex align-items-center gap-1 mb-2 text-warning">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
-            <span class="small text-secondary ms-2">4.8 (124)</span>
+          <div class="product-meta text-secondary small mb-1">{{ product.category }}</div>
+          <h6 class="card-title mb-2 fw-semibold" style="color:#225d59;">{{ product.name }}</h6>
+          <div class="rating-row d-flex align-items-center gap-1 mb-2 text-warning">
+            @for (star of getStarRating(product.rating); track $index) {
+            <i [class]="star"></i>
+            }
+            <span class="small text-secondary ms-2">{{ product.rating }} ({{ product.reviewCount }})</span>
           </div>
           <div class="d-flex align-items-baseline gap-2">
-            <div class="h5 mb-0 text-primary">$299</div>
-            <div class="text-decoration-line-through text-secondary">$399</div>
+            <div class="h5 mb-0 text-primary">${{ product.price }}</div>
+            @if (product.originalPrice) {
+            <div class="text-decoration-line-through text-secondary small">${{ product.originalPrice }}</div>
+            }
           </div>
         </div>
       </div>
     </div>
-
-    <!-- Product Card 2 -->
-    <div class="col-12 col-md-6 col-xl-3">
-      <div class="card product-card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-        <div class="product-media position-relative">
-          <img src="images/hero-shopping.jpg" class="w-100" alt="Designer Leather Wallet" />
-          <span class="badge position-absolute top-2 start-2 bg-primary text-white">New</span>
-        </div>
-        <div class="card-body">
-          <div class="text-secondary small">Fashion</div>
-          <h6 class="card-title mb-2">Designer Leather Wallet</h6>
-          <div class="d-flex align-items-center gap-1 mb-2 text-warning">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
-            <span class="small text-secondary ms-2">4.9 (67)</span>
-          </div>
-          <div class="d-flex align-items-baseline gap-2">
-            <div class="h5 mb-0 text-primary">$89</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Product Card 3 -->
-    <div class="col-12 col-md-6 col-xl-3">
-      <div class="card product-card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-        <div class="product-media position-relative">
-          <img src="images/hero-shopping.jpg" class="w-100" alt="Smart Home Speaker" />
-          <span class="badge position-absolute top-2 end-2 bg-danger text-white">-20%</span>
-        </div>
-        <div class="card-body">
-          <div class="text-secondary small">Electronics</div>
-          <h6 class="card-title mb-2">Smart Home Speaker</h6>
-          <div class="d-flex align-items-center gap-1 mb-2 text-warning">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
-            <span class="small text-secondary ms-2">4.7 (89)</span>
-          </div>
-          <div class="d-flex align-items-baseline gap-2">
-            <div class="h5 mb-0 text-primary">$199</div>
-            <div class="text-decoration-line-through text-secondary">$249</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Product Card 4 -->
-    <div class="col-12 col-md-6 col-xl-3">
-      <div class="card product-card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-        <div class="product-media position-relative">
-          <img src="images/hero-shopping.jpg" class="w-100" alt="Minimalist Desk Lamp" />
-        </div>
-        <div class="card-body">
-          <div class="text-secondary small">Home</div>
-          <h6 class="card-title mb-2">Minimalist Desk Lamp</h6>
-          <div class="d-flex align-items-center gap-1 mb-2 text-warning">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
-            <span class="small text-secondary ms-2">4.6 (43)</span>
-          </div>
-          <div class="d-flex align-items-baseline gap-2">
-            <div class="h5 mb-0 text-primary">$149</div>
-          </div>
-        </div>
-      </div>
-    </div>
+    }
   </div>
 
   <!-- Load More Button -->

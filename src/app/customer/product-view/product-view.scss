@@ -4,30 +4,27 @@
   width: 64px;
   height: 64px;
   border-radius: .75rem;
-  background: #f3f5f8;
-  border: 1px solid #e6e9ee;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
 }
 
-.thumb-btn.active { outline: 2px solid #0d6efd; }
+.thumb-btn.active { outline: 2px solid var(--border-focus); }
 
 .pv-qty .form-control { width: 56px; }
 .pv-qty .btn { width: 40px; }
 
 /* Tabs */
 :host ::ng-deep .p-tabview-nav {
-  background: #f6f8fa;
+  background: var(--bg-secondary);
   border-radius: .75rem;
   padding: .25rem;
 }
 
-:host ::ng-deep .p-tabview-nav li .p-tabview-nav-link {
-  border: 0;
-  border-radius: .5rem;
-}
+
 
 :host ::ng-deep .p-tabview-nav li.p-highlight .p-tabview-nav-link {
-  background: #ffffff;
-  box-shadow: 0 0 0 1px #e9eef3 inset;
+  background: var(--bg-card);
+  box-shadow: 0 0 0 1px var(--border-primary) inset;
 }
 
 .bullet {
@@ -39,5 +36,5 @@
 
 .cart-btn{
   background-color: var(--hero-primary);
-  color: #fff;
+  color: var(--text-inverse);
 }
