@@ -1,24 +1,25 @@
 .about-section {
-  background: linear-gradient(180deg, #f8fbff 60%, #e9f9ee 100%);
+  background: linear-gradient(135deg, var(--gradient-color-1) 20%,var(--gradient-color-2) 100%);
   padding: 60px 0 40px 0;
   text-align: center;
 }
 .stat-number {
-  color: #437079;
-  font-size: 2.1rem;
+  color: var(--hero-primary);
+  font-size: 2.3rem;
   font-weight: 700;
 }
 .btn-primary-custom {
-  background: linear-gradient(90deg, #437079 0%,#437079 100%);
+  background: var(--hero-primary);
   border: none;
-  color: #fff;
+  color: var(--text-inverse);
 }
 
 .btn-primary-custom:hover {
-  box-shadow: 1px 3px 10px grey;
+  box-shadow: var(--shadow-md);
 }
 
 .stats-section {
+  background-color: var(--hero-bg);
   padding: 40px 0 20px 0;
 }
 
@@ -34,10 +35,19 @@
 
 .story-section {
   padding: 60px 15px;
+  background-color: var(--product-bg);
+}
+
+.story-section h2 {
+  font-size: 2.4rem;
+}
+
+.story-section p {
+  font-size: 1.15rem;
 }
 
 .gradient-box {
-  background: linear-gradient(135deg, #DCE5E5 0%,#F7EDE3 100%);
+  background: linear-gradient(135deg, var(--gradient-color-1) 0%,var(--gradient-color-2) 100%);
   border-radius: 1.25rem;
   display: flex;
   flex-direction: column;
@@ -50,29 +60,30 @@
 
 .icon-people {
   font-size: 3rem;
-  color: #337eff;
+  color: var(--info);
   margin-bottom: 1rem;
 }
 
 .btn-outline-secondary:hover {
-  background-color: #cb8a46;
-  border-color: #cb8a46;
+  background-color: var(--btn-color);
+  border-color: var(--btn-color);
 }
 
 .gradient-box .title {
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 0.5rem;
-  font-size: 1.25rem;
+  font-size: 1.75rem;
+  color: var(--text-primary);
 }
 
 .gradient-box .subtitle {
-  color: #6c757d;
-  font-size: 1rem;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
 }
 /* Responsive height for the right side box to match left text block height on large screens */
 @media (min-width: 992px) {
   .gradient-box {
-    min-height: 300px;
+    min-height: 540px;
   }
 }
 
@@ -90,15 +101,16 @@
 
 .values-section .subtitle {
   text-align: center;
-  color: #6c757d;
+  color: var(--text-secondary);
   font-size: 1.2rem;
   margin-bottom: 36px;
 }
 
 .values-card {
-  background: #fff;
+  background: var(--card-bg);
   border-radius: 16px;
-  box-shadow: 0 4px 16px rgba(40, 60, 90, 0.06);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-primary);
   padding: 40px 28px 28px 28px;
   margin-bottom: 30px;
   text-align: center;
@@ -107,11 +119,11 @@
 }
 
 .values-card:hover {
-  box-shadow: 0 6px 20px rgba(40, 60, 90, 0.10);
+  box-shadow: var(--shadow-card-hover);
 }
 
 .icon-box {
-  background: #ECF2F2;
+  background: var(--icon-bg-blue);
   border-radius: 16px;
   margin: 0 auto 18px auto;
   width: 64px;
@@ -120,27 +132,23 @@
   align-items: center;
   justify-content: center;
   font-size: 2rem;
-  color: #225d59;
+  color: var(--hero-primary);
 }
 
 .card-title {
   font-weight: 600;
   margin-bottom: 10px;
   font-size: 1.3rem;
+  color: var(--text-primary);
 }
 
 .card-text {
-  color: #6c757d;
+  color: var(--text-secondary);
   font-size: 1.06rem;
 }
 
 .mission-section {
-  min-height: 60vh;
-  padding: 80px 0 40px 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  background-color: var(--product-bg);
 }
 .mission-icon {
   width: 70px;
@@ -150,36 +158,37 @@
   justify-content: center;
   border-radius: 16px;
   margin-bottom: 30px;
-  background: linear-gradient(135deg,#63857D 0%,#CBA272 100%);
-  box-shadow: 0 8px 32px rgba(58,201,162,0.07);
+  background: var(--hero-btn);
+  box-shadow: var(--shadow-lg);
 }
 .mission-icon i {
   font-size: 2.3rem;
-  color: #fff;
+  color: var(--text-inverse);
 }
 .mission-title {
   font-weight: 700;
   font-size: 2.75rem;
   margin-bottom: 28px;
   text-align: center;
+  color: var(--text-primary);
 }
 .mission-text {
   font-size: 1.35rem;
-  color: #6c757d;
+  color: var(--text-secondary);
   text-align: center;
   margin-bottom: 38px;
 }
 .btn-mission {
-  background: #cb8a46;
-  color: #fff;
+  background: var(--btn-color);
+  color: var(--text-inverse);
   border-radius: 12px;
   padding: 13px 36px;
   font-size: 1.13rem;
   font-weight: 500;
-  box-shadow: 0 4px 16px rgba(35,211,102,0.08);
+  box-shadow: var(--shadow-md);
   border: none;
   transition: background 0.2s;
 }
 .btn-mission:hover {
-  box-shadow: 1px 3px 10px grey;
+  box-shadow: var(--shadow-lg);
 }

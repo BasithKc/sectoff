@@ -10,48 +10,50 @@
   --btn-color: #e1a143;
 
   --hero-bg: #FFF;
-  --product-bg: #FFF;
+  --product-bg: #FCFBFA;
   --card-bg: #fff;
+  --gradient-color-1: #DCE5E5;
+  --gradient-color-2: #F7EDE3;
 
   --header-color: #295456;
-  
+
   /* Background Colors */
   --bg-primary: #ffffff;
   --bg-secondary: #f8f9fa;
   --bg-tertiary: #e9ecef;
   --bg-card: #ffffff;
   --bg-overlay: rgba(0, 0, 0, 0.5);
-  
+
   /* Text Colors */
   --text-primary: #212529;
   --text-secondary: #6c757d;
   --text-muted: #adb5bd;
   --text-inverse: #ffffff;
-  
+
   /* Border Colors */
   --border-primary: #dee2e6;
   --border-secondary: #e9ecef;
   --border-focus: #3c9fae;
-  
+
   /* Shadow Colors */
   --shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
   --shadow-md: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
   --shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
   --shadow-card: 0 4px 32px rgba(34, 93, 89, 0.12);
   --shadow-card-hover: 0 8px 40px rgba(34, 93, 89, 0.19);
-  
+
   /* Status Colors */
   --success: #28a745;
   --warning: #ffc107;
   --danger: #dc3545;
   --info: #17a2b8;
-  
+
   /* Badge Colors */
   --badge-best-seller: #F5A885;
   --badge-new: #347fb3;
   --badge-discount: #ea3d41;
   --badge-featured: #d5dadf;
-  
+
   /* Icon Colors */
   --icon-blue: #4576da;
   --icon-pink: #e83e8c;
@@ -59,7 +61,7 @@
   --icon-purple: #8c6ec5;
   --icon-orange: #f2994a;
   --icon-info: #4b95b6;
-  
+
   /* Icon Backgrounds */
   --icon-bg-blue: #ebf2fe;
   --icon-bg-pink: #FDECF5;
@@ -72,13 +74,18 @@
 /* Dark Theme Variables */
 .dark-theme {
   /* Brand Colors */
-  --hero-primary: #4a9b96;
+  --hero-primary: #fff;
   --hero-accent: #c4c17a;
   --hero-btn: linear-gradient(90deg, #5bb3c4 0%, #6bc4a8 100%);
   --btn-color: #f0b469;
+
   --hero-bg: #102020;
   --product-bg: #0D1B1C;
   --card-bg: #152728;
+  --gradient-color-1: #142728;
+  --gradient-color-2: #373A30;
+
+
   /* Background Colors */
   --bg-primary: #1a1a1a;
   --bg-secondary: #2d2d2d;
@@ -88,37 +95,37 @@
 
   --header-color: #fff;
 
-  
+
   /* Text Colors */
   --text-primary: #ffffff;
   --text-secondary: #b3b3b3;
   --text-muted: #808080;
   --text-inverse: #1a1a1a;
-  
+
   /* Border Colors */
   --border-primary: #404040;
   --border-secondary: #4d4d4d;
   --border-focus: #5bb3c4;
-  
+
   /* Shadow Colors */
   --shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.3);
   --shadow-md: 0 0.5rem 1rem rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.5);
   --shadow-card: 0 4px 32px rgba(0, 0, 0, 0.3);
   --shadow-card-hover: 0 8px 40px rgba(0, 0, 0, 0.4);
-  
+
   /* Status Colors */
   --success: #4caf50;
   --warning: #ff9800;
   --danger: #f44336;
   --info: #2196f3;
-  
+
   /* Badge Colors */
   --badge-best-seller: #ff8a65;
   --badge-new: #64b5f6;
   --badge-discount: #ef5350;
   --badge-featured: #90a4ae;
-  
+
   /* Icon Colors */
   --icon-blue: #64b5f6;
   --icon-pink: #f06292;
@@ -126,7 +133,7 @@
   --icon-purple: #ba68c8;
   --icon-orange: #ffb74d;
   --icon-info: #4fc3f7;
-  
+
   /* Icon Backgrounds */
   --icon-bg-blue: rgba(100, 181, 246, 0.1);
   --icon-bg-pink: rgba(240, 98, 146, 0.1);
@@ -146,7 +153,12 @@ body {
   color: var(--text-primary);
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: var(--header-color);
 }
 
@@ -158,7 +170,7 @@ a {
 .page-title {
   font-weight: 700;
   color: var(--hero-primary);
-  margin-bottom: 10px;
+  margin-bottom: 25px;
 }
 
 /* Card Styles */
@@ -174,16 +186,20 @@ a {
 
 /* Form Controls */
 .form-control {
-  background-color: var(--bg-primary);
-  border-color: var(--border-primary);
+  background-color: var(--product-bg);
   color: var(--text-primary);
+  padding: 10px !important;
 }
 
 .form-control:focus {
-  background-color: var(--bg-primary);
-  border-color: var(--border-focus);
+  box-shadow: none;
+  background-color: var(--bg-secondary);
   color: var(--text-primary);
-  box-shadow: 0 0 0 0.2rem rgba(60, 159, 174, 0.25);
+}
+
+.form-control::placeholder {
+  color: var(--text-muted);
+  font-size: 0.95rem;
 }
 
 /* Button Styles */

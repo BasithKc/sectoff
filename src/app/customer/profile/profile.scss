@@ -1,5 +1,5 @@
   .container {
-    min-height: 100vh;
+    min-height: 80vh;
   }
   .profile-card {
     background: var(--card-bg);
@@ -36,7 +36,6 @@
     }
   }
   :host ::ng-deep {
-    .custom-tabs {
       .p-tablist-tab-list {
         border-radius: 14px;
         margin-bottom: 17px;
@@ -46,8 +45,6 @@
         margin-bottom: 0;
         border: none;
       }
-    }
-
   }
   .panel-card {
     background: var(--card-bg);
@@ -161,12 +158,17 @@
   .signout-btn {
     background: var(--danger) !important;
   }
+
+  :host ::ng-deep {
+    .p-tablist, .p-tabpanels {
+      background: var(--card-bg) !important;
+    }
+  }
   @media (max-width: 991px) {
     .panel-card { padding: 18px; min-height:230px;}
     .profile-card {padding: 18px};
   }
   @media (max-width: 767px) {
     .panel-card { padding: 10px 6vw; }
-    .custom-tabs .p-tabview-nav-link { font-size: 1rem; padding: 10px 16px;}
   }
   

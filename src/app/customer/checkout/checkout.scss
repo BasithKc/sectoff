@@ -1,13 +1,13 @@
 
   .checkout-card {
-    border: 1px solid #e4ece9;
+    border: 1px solid var(--border-primary);
     border-radius: 14px;
-    background: #fff;
+    background: var(--card-bg);
     padding: 32px 24px;
     margin-bottom: 28px;
   }
   .section-title {
-    color: #295854;
+    color: var(--hero-primary);
     font-weight: 500;
     font-size: 1.2rem;
     margin-bottom: 18px;
@@ -15,21 +15,16 @@
     align-items: center;
     gap: 9px;
   }
-  .form-control, .form-select {
-    border-radius: 8px;
-    border: 1px solid #e4ece9;
-    background: #f9fbfa;
-    font-size: 1.02rem;
-  }
+
   label.form-label {
-    color: #295854;
+    color: var(--hero-primary);
     font-weight: 500;
     font-size: 1rem;
   }
   .order-summary-title {
-    font-weight: 500;
+    font-weight: 600;
     font-size: 1.2rem;
-    color: #295854;
+    color: var(--hero-primary);
     margin-bottom: 18px;
   }
   .summary-item {
@@ -40,7 +35,7 @@
   .summary-img-placeholder {
     height: 44px;
     width: 44px;
-    background: #f3f6f4;
+    background: var(--bg-secondary);
     border-radius: 10px;
     margin-right: 12px;
   }
@@ -48,17 +43,17 @@
     flex-grow: 1;
   }
   .summary-item-title {
-    color: #295854;
+    color: var(--hero-primary);
     font-size: 1.08rem;
     font-weight: 500;
   }
   .summary-item-qty {
     font-size: 0.96rem;
-    color: #619287;
+    color: var(--text-secondary);
   }
   .summary-item-price {
     font-weight: 700;
-    color: #295854;
+    color: var(--hero-primary);
     font-size: 1rem;
     min-width: 95px;
     text-align: right;
@@ -66,7 +61,7 @@
   .summary-table {
     width: 100%;
     font-size: 1.05rem;
-    color: #295854;
+    color: var(--hero-primary);
     margin-top: 16px;
   }
   .summary-table tr td {
@@ -75,25 +70,25 @@
   .summary-total {
     font-weight: 700;
     font-size: 1.13rem;
-    color: #295854;
-    border-top: 1px solid #e4ece9;
+    color: var(--hero-primary);
+    border-top: 1px solid var(--border-primary);
     padding-top: 8px;
   }
   .secure-row {
     display: flex;
     align-items: center;
     margin-bottom: 14px;
-    color: #295854;
+    color: var(--hero-primary);
     font-size: 1rem;
   }
   .secure-row i {
     margin-right: 8px;
-    color: #55a987;
+    color: var(--success);
     font-size: 1.23rem;
   }
   .complete-btn {
-    background: #3d6d68;
-    color: #fff;
+    background: var(--success);
+    color: var(--text-inverse);
     width: 100%;
     font-size: 1rem;
     border-radius: 9px;
@@ -102,20 +97,20 @@
     transition: background 0.17s;
   }
   .complete-btn:hover {
-    background: #295854;
+    background: var(--hero-primary);
   }
   /* Custom radio styling */
   .form-check-input:checked {
-    background-color: #22645a;
-    border-color: #22645a;
+    background-color: var(--success);
+    border-color: var(--success);
   }
   .form-check-input {
     margin-top: 0.22rem;
     border-radius: 50%;
-    border: 1.9px solid #bdd9d1;
+    border: 1.9px solid var(--border-primary);
   }
   .form-check-label {
-    color: #295854;
+    color: var(--hero-primary);
     font-weight: 500;
     font-size: 1.01rem;
     margin-right: 12px;

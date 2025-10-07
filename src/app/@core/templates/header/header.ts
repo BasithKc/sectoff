@@ -17,6 +17,9 @@ export class Header {
   isDarkMode = this.themeService.isDarkMode.bind(this.themeService);
 
   toggleDarkMode() {
+    const html = document.querySelector('html');
+
+    this.isDarkMode() ? html?.classList.add('my-app-dark') : html?.classList.remove('my-app-dark');
     this.themeService.toggleTheme();
   }
 }

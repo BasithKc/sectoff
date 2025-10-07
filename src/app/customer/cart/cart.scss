@@ -1,6 +1,6 @@
 .cart-item-card {   
   border-radius: 16px;
-  background: var(--bg-card);
+  background: var(--card-bg);
   border: 1px solid var(--border-primary);
   padding: 24px;
   margin-bottom: 18px;
@@ -16,12 +16,13 @@
 }
 .cart-item-details h6 {
   color: var(--text-primary);
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 2px;
+  font-size: 1.3rem;
 }
 .cart-item-details .price {
   color: var(--text-secondary);
-  font-size: 1rem;
+  font-size: 1.2rem;
 }
 .cart-actions, .cart-total {
   display: flex;
@@ -33,9 +34,9 @@
   border: 1px solid var(--border-primary);
   width: 36px;
   height: 36px;
-  background: var(--bg-card);
+  background: var(--product-bg);
   color: var(--hero-primary);
-  font-size: 1.2rem;
+  font-size: .8rem;
 }
 .qty-btn:focus { box-shadow: none; }
 .remove-link {
@@ -53,13 +54,14 @@
 .order-summary-card {
   border-radius: 16px;
   border: 1px solid var(--border-primary);
-  background: var(--bg-card);
+  background: var(--card-bg);
   padding: 32px 24px;
   margin-bottom: 20px;
 }
 .order-title, .coupon-title {
   color: var(--hero-primary);
-  font-weight: 700;
+  font-weight: 600;
+  font-size: 1.3rem;
   margin-bottom: 16px;
 }
 .order-summary-row {
@@ -72,7 +74,7 @@
   margin-top: 18px;
   padding-top: 14px;
   font-weight: 700;
-  font-size: 1.18rem;
+  font-size: 1.2rem;
   color: var(--hero-primary);
 }
 .btn-checkout {
@@ -90,9 +92,10 @@
 .btn-continue {
   border-radius: 8px;
   border: 1px solid var(--border-primary);
-  background: var(--bg-card);
+  background: var(--card-bg);
   color: var(--hero-primary);
-  font-weight: 500;
+  font-weight: 600;
+  font-size: 1rem;
   width: 100%;
   padding: 12px;
   text-align: center;
@@ -103,15 +106,7 @@
     background-color: var(--btn-color);
     color: var(--text-inverse);
 }
-.coupon-input-group input,
-.coupon-input-group button {
-  border: none !important;
-  box-shadow: none !important;
-}
-.coupon-input-group input {
-  background: transparent;
-  color: var(--text-primary);
-}
+
 .coupon-input-group button {
   color: var(--hero-primary);
 }

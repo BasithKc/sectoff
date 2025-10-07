@@ -50,7 +50,6 @@ export class ThemeService {
     if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
       localStorage.setItem(this.THEME_KEY, theme);
     }
-    
     this.applyTheme(theme);
   }
 
@@ -61,18 +60,22 @@ export class ThemeService {
     }
 
     const body = document.body;
+    const html = document.querySelector('html');
     
     // Remove existing theme classes
     body.classList.remove('light-theme', 'dark-theme');
-    
+    html?.classList.remove('my-app-dark');
+
     // Add new theme class
     body.classList.add(`${theme}-theme`);
     
     // Apply PrimeNG dark mode class
     if (theme === 'dark') {
       body.classList.add('my-app-dark');
+      html?.classList.add('my-app-dark');
     } else {
       body.classList.remove('my-app-dark');
+      html?.classList.remove('my-app-dark');
     }
   }
 
